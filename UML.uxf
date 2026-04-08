@@ -1,0 +1,44 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>220</x><y>430</y><w>140</w><h>120</h></coordinates><panel_attributes>Computer
+--
+- isMediumAI
+- guessHistory
+
++ generateSecretCode()
++ generateRandom()
++ makeGuess()</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>220</x><y>20</y><w>110</w><h>100</h></coordinates><panel_attributes>Game
+--
++ generate()
++ startGame()
+- maxGuesses
++ compare()</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>390</x><y>10</y><w>120</w><h>100</h></coordinates><panel_attributes>Feedback
+--
+- bulls:int
+- cows:int
+
++ isPerfect()</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>20</x><y>10</y><w>130</w><h>90</h></coordinates><panel_attributes>SecretCode
+--
+- code:String
++ generate()
++ generateRandom()
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>350</x><y>270</y><w>100</w><h>80</h></coordinates><panel_attributes>GameUI
+--
++ start()
++ printIn()
++ prompt()
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>40</x><y>430</y><w>120</w><h>90</h></coordinates><panel_attributes>Player
+--
++ input()
++ printIn()
++ printOutResult()</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>170</x><y>380</y><w>140</w><h>70</h></coordinates><panel_attributes>lt=.
+</panel_attributes><additional_attributes>120;50;120;20;10;20</additional_attributes></element><element><id>Relation</id><coordinates><x>70</x><y>340</y><w>130</w><h>110</h></coordinates><panel_attributes>lt=&lt;&lt;.
+</panel_attributes><additional_attributes>110;10;110;60;10;60;10;90</additional_attributes></element><element><id>UMLClass</id><coordinates><x>190</x><y>560</y><w>100</w><h>40</h></coordinates><panel_attributes>&lt;&lt;java.lang&gt;&gt;
+Exception</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>60</x><y>640</y><w>150</w><h>30</h></coordinates><panel_attributes>InvalidCodeException</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>270</x><y>640</y><w>160</w><h>30</h></coordinates><panel_attributes>InvalidOptionException</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>130</x><y>610</y><w>220</w><h>50</h></coordinates><panel_attributes>lt=.
+</panel_attributes><additional_attributes>10;30;10;20;200;20;200;30</additional_attributes></element><element><id>Relation</id><coordinates><x>220</x><y>590</y><w>30</w><h>60</h></coordinates><panel_attributes>lt=.&gt;&gt;
+</panel_attributes><additional_attributes>10;40;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>90</x><y>270</y><w>150</w><h>80</h></coordinates><panel_attributes>&lt;&lt;interface&gt;&gt;
+IPlayer 
+--
++ generateRandom()
++ makeGuess()</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>230</x><y>300</y><w>140</w><h>30</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;10;120;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>180</x><y>180</y><w>180</w><h>40</h></coordinates><panel_attributes>InvalidCodeException
+InvalidOptionException</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>260</x><y>110</y><w>70</w><h>90</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;-
+throws</panel_attributes><additional_attributes>10;70;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>140</x><y>30</y><w>100</w><h>40</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;-
+</panel_attributes><additional_attributes>80;20;10;20</additional_attributes></element></diagram>
